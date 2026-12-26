@@ -345,10 +345,11 @@ dependency installed — `import mt_lnn` works as before, the optional
 features simply don't appear in `__all__`.
 
 At matched parameter count on Selective Copy, **MT-LNN's held-out
-sequence-exact accuracy is 44× the Transformer baseline**. Both baselines
-overfit (~92 % training accuracy collapsing to ~45 % token / 2 % sequence
-held-out); MT-LNN's inductive biases — 13 protofilaments, GTP renewal,
-RMC coupling, MAPGate — close the generalisation gap. Anesthesia hooks
+sequence-exact accuracy is 0.866 ± 0.089 vs. the Transformer's 0.796 ± 0.076**
+(5 seeds, ~200 K params) — a small edge within overlapping seed variance, not
+the "44×" the old buggy evaluation reported (see the correction at the top).
+MT-LNN's inductive biases — 13 protofilaments, GTP renewal,
+RMC coupling, MAPGate — close part of the generalisation gap. Anesthesia hooks
 attach only to MT-DL and the GlobalCoherenceLayer, so AVP is by
 construction architecturally specific to MT-LNN. See
 [BENCHMARKS.md](BENCHMARKS.md) for the full report.
